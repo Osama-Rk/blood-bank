@@ -1,0 +1,13 @@
+{
+  "name": "سجل المتبرعين الميداني",
+  "short_name": "بنك الدم الميداني",
+  "description": "نظام ميداني لإدارة سجلات المتبرعين بالدم والتوافق الطبي والنداء العاجل",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#b91c1c",
+  "orientation": "portrait-primary"
+}
